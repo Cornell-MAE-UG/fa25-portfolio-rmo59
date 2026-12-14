@@ -2,7 +2,7 @@
 layout: project
 title: Fluids and Heat Transfer Lab
 description: Final Design Project
-image: /assets/images/4272_graph.jpg
+image: /assets/images/HT_2.png
 ---
 
 Project Overview:
